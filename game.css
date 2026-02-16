@@ -1,0 +1,57 @@
+*{
+    background-color: blanchedalmond;
+
+}
+body{
+    text-align: center;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+
+}
+.game{
+    margin-bottom: 40px;
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    height:20vmin;
+    width: 20vmin;
+    font-size: 10vmin;
+    background-color: darkcyan;
+    color: floralwhite;
+    border-color: darkorange;
+    
+}
+
+#reset{
+    height: 40px;
+    background-color: black;
+    color: cyan;
+    border-radius: 1rem;
+    border: none;
+}
+#win{
+    color:darkcyan;
+    font-size: 30px;
+}
+#newgamebtn{
+    height: 40px;
+    background-color: black;
+    color: cyan;
+    border-radius: 1rem;
+    border: none;
+    margin-bottom: 30px;
+}
+.hide{
+    display: none;
+}
